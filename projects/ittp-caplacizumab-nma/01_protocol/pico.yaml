@@ -1,0 +1,112 @@
+# ittp-caplacizumab-nma — PICO / protocol contract (Stage 01, 2026-12-19)
+population:
+  description: "Patients with an acute episode (initial or relapse) of immune-mediated thrombotic thrombocytopenic purpura (iTTP)"
+  age_range: "Adults ≥18 years; mixed adult/adolescent cohorts eligible if ≥80% adults or adult data separable; paediatric-only cohorts excluded"
+  condition: "iTTP = acquired TTP with severe ADAMTS13 deficiency (<10 IU/dL or <10%) and/or anti-ADAMTS13 antibodies; congenital TTP (cTTP) and secondary TMA (HUS, DIC, transplant/drug/pregnancy-associated without ADAMTS13 <10%) excluded"
+intervention:
+  description: "Add-on strategies to therapeutic plasma exchange (TPE) + corticosteroids: front-line rituximab; caplacizumab (anti-vWF nanobody); caplacizumab + front-line rituximab"
+comparison:
+  description: "TPE + corticosteroids (reference node); any pair of the four nodes is eligible"
+nodes:
+  - id: TPE_S
+    label: "TPE + corticosteroids"
+  - id: TPE_S_R
+    label: "TPE + corticosteroids + front-line rituximab"
+  - id: TPE_S_C
+    label: "TPE + corticosteroids + caplacizumab"
+  - id: TPE_S_C_R
+    label: "TPE + corticosteroids + caplacizumab + front-line rituximab"
+node_assignment_rule: >-
+  Front-line rituximab = started during the acute episode (before clinical response or within the first 14 days of TPE,
+  per study definition). Arms with mixed rituximab use are assigned to the +rituximab node if ≥50% of patients received
+  front-line rituximab (sensitivity: exclude arms with 20-80% use). Other immunosuppressants (cyclophosphamide,
+  cyclosporine, bortezomib) are not separate nodes; studies whose only contrast involves them are excluded.
+outcomes:
+  primary:
+    - name: "Composite of death, exacerbation or refractoriness during the acute episode"
+      type: "binary"
+      unit: "OR with 95% CI"
+  secondary:
+    - {name: "All-cause mortality (in-hospital or ≤30 days)", type: "binary", unit: "OR with 95% CI"}
+    - {name: "Exacerbation (IWG 2021)", type: "binary", unit: "OR with 95% CI"}
+    - {name: "Refractory disease (IWG 2021)", type: "binary", unit: "OR with 95% CI"}
+    - {name: "Relapse within 12 months (IWG 2021)", type: "binary", unit: "OR with 95% CI (HR if reported)"}
+    - {name: "Time to platelet count response", type: "continuous/time-to-event", unit: "MD in days (HR if reported)"}
+    - {name: "Number of TPE sessions", type: "continuous", unit: "MD"}
+    - {name: "Length of hospital stay", type: "continuous", unit: "MD in days"}
+    - {name: "Major thromboembolic events", type: "binary", unit: "OR with 95% CI"}
+  harms:
+    - {name: "Major or clinically relevant bleeding", type: "binary", unit: "OR with 95% CI"}
+    - {name: "Serious adverse events", type: "binary", unit: "OR with 95% CI"}
+setting:
+  timeframe: "Patients treated from 2005-01-01 onward (≥50% of enrolment period); publications 2005 to search date"
+  geography: "Any"
+study_types:
+  include:
+    - "Randomised controlled trials (any phase) comparing ≥2 eligible nodes"
+    - "Comparative observational studies (prospective or retrospective cohort, registry, including historical-control designs) comparing ≥2 eligible nodes with ≥10 patients per arm"
+  exclude:
+    - "Single-arm studies, case series, case reports"
+    - "Conference abstracts without full report (recorded for ROB-MEN only)"
+    - "Reviews, editorials, letters without original comparative data"
+    - "Congenital TTP, secondary TMA, paediatric-only cohorts"
+    - "TPE-free or plasma-infusion-only regimens (not eligible nodes)"
+    - "Studies treating most patients before 2005"
+language: "No language restriction at search; non-English full texts translated"
+analysis_type:
+  preliminary: "nma_candidate"
+  confirmed: ""
+  confirmation_stage: ""
+  rationale: "4 treatment strategies sharing TPE + corticosteroids as common background; connectivity and transitivity to be confirmed at Stage 03b"
+  single_arm_proportion: "unknown (single-arm excluded by design)"
+  transitivity_plausible: "uncertain"
+  network_connected: "unknown"
+registration:
+  status: "pending"
+  registry: "PROSPERO"
+  id: ""
+  date: ""
+estimand:
+  target_population: "Adults with an acute iTTP episode treated in post-2005 practice"
+  summary_measure: "OR (conditional on study); adjusted estimates preferred for observational studies when reported"
+  intercurrent_events: "Treatment policy (as-assigned strategy); death handled as part of the primary composite"
+  scale_of_interpretation: "Relative effect (OR) plus absolute risk per 1,000 (baseline risk: pooled TPE + corticosteroids arms)"
+  mid:
+    value: "none"
+    source: "No published minimal important difference for iTTP outcomes; GRADE default thresholds used for imprecision"
+  pre_specified_effect_modifiers:
+    - "study_design (RCT vs observational)"
+    - "historical_control (yes/no)"
+    - "episode_type (proportion initial vs relapse episode)"
+    - "adamts13_confirmed (proportion with ADAMTS13 <10%)"
+    - "rituximab_coexposure (proportion in non-rituximab nodes receiving rituximab)"
+    - "enrolment_midpoint_year"
+analysis_plan:
+  reference: "TPE_S"
+  outcomes:
+    - {name: "composite death/exacerbation/refractoriness", measure: OR, mid: none, mid_reason: "No published MID for iTTP; interpreted against no effect with GRADE default imprecision thresholds", mid_source: ""}
+    - {name: "all-cause mortality", measure: OR, mid: none, mid_reason: "No published MID", mid_source: ""}
+    - {name: "exacerbation", measure: OR, mid: none, mid_reason: "No published MID", mid_source: ""}
+    - {name: "relapse within 12 months", measure: OR, mid: none, mid_reason: "No published MID", mid_source: ""}
+    - {name: "time to platelet count response", measure: MD, mid: none, mid_reason: "No published MID", mid_source: ""}
+    - {name: "number of TPE sessions", measure: MD, mid: none, mid_reason: "No published MID", mid_source: ""}
+  timepoints:
+    applicable: true
+    windows: ["acute:0-13:6", "relapse12:26-78:52"]
+    rule: closest
+    sensitivity_rules: [latest]
+    reason: "Acute-episode outcomes follow IWG 2021 definitions (exacerbation ≤30 days after TPE stop); relapse is read at the assessment closest to 12 months"
+  harms_outcomes: ["major or clinically relevant bleeding", "serious adverse events", "major thromboembolic events"]
+  restrictions: ["adamts13_unconfirmed", "historical_control", "relapse_episode_only"]
+  combining_designs: "Primary: NMA of RCTs + observational studies with design-specific bias assessment; sensitivity: RCT-only, and design-adjusted analysis (observational evidence down-weighted / bias-adjusted, Efthimiou et al. Stat Med 2017)"
+  model: "Frequentist random-effects NMA (netmeta) primary; Bayesian (gemtc) sensitivity; consistency via node-splitting/design-by-treatment interaction where loops exist"
+  software: "R: netmeta, meta, gemtc"
+certainty:
+  framework: "CINeMA (NMA)"
+  nma_conclusions: "minimally contextualised"
+  rob_tool: "RoB 2 (RCTs); ROBINS-I V2 (non-randomised studies)"
+  rob_me: true
+subgroup_analyses:
+  - {name: "Study design", variable: "RCT vs observational"}
+  - {name: "Episode type", variable: "initial vs relapse episode"}
+  - {name: "Historical vs concurrent controls", variable: "historical_control"}

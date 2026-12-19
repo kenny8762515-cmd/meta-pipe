@@ -1,7 +1,7 @@
 {
   "project_name": "ittp-caplacizumab-nma",
   "project_root": "/home/user/meta-pipe/projects/ittp-caplacizumab-nma",
-  "timestamp": "2026-12-19T08:23:07.797789Z",
+  "timestamp": "2026-12-19T08:29:17.010229Z",
   "stages": {
     "01_protocol": {
       "stage": "01_protocol",
@@ -14,7 +14,7 @@
         "eligibility.md"
       ],
       "file_count": 5,
-      "last_modified": "2026-12-19T08:22:47.078396"
+      "last_modified": "2026-12-19T08:29:00.261813"
     },
     "02_search": {
       "stage": "02_search",

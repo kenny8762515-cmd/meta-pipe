@@ -48,3 +48,10 @@
 - `substantive_novelty: true` — no published or registered NMA of iTTP treatment strategies found.
 - Network scope: **strategy A** — nodes TPE+steroid, +rituximab, +caplacizumab, +caplacizumab+rituximab;
   studies treating patients from 2005 onward; plasma infusion and TPE-free regimens not nodes.
+
+## 2026-12-19 — Stage 01 protocol drafted
+- Files: `pico.yaml`, `eligibility.md`, `outcomes.md`, `search-plan.md`, `analysis-type-decision.md`.
+- Review-team choices (agent proposals, approved scope by user; flagged as not from a published standard):
+  node-assignment rule (≥50% front-line rituximab), composite primary outcome, ≥10 patients/arm, no language limit,
+  conference abstracts excluded but logged for ROB-MEN.
+- Registration: `pending` — PROSPERO registration recommended before the Stage 02 search.

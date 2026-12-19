@@ -1,6 +1,6 @@
 # Pipeline progress — ittp-caplacizumab-nma
 
-_Snapshot written by tooling/hooks/pipeline-progress.sh at 2026-12-19T08:23:07Z (session `765b71e3`)._
+_Snapshot written by tooling/hooks/pipeline-progress.sh at 2026-12-19T08:29:16Z (session `765b71e3`)._
 
 | Stage | What it holds | Done | Files |
 |---|---|---|---|
@@ -26,7 +26,7 @@ warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be remo
 ============================================================
 
 📁 Location: /home/user/meta-pipe/projects/ittp-caplacizumab-nma
-⏰ Checked: 2026-12-19T08:23:07.688851Z
+⏰ Checked: 2026-12-19T08:29:16.874567Z
 ✅ Completion: 22%
 🎯 Current Stage: 01_protocol
 ➡️  Next Action: Complete 01_protocol (Protocol Development)
