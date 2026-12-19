@@ -1,0 +1,38 @@
+scan:
+  registry_years: 3
+  review_years: 3
+  positive_control: CRD420251083802
+
+candidates:
+  - id: ittp-caplacizumab-nma
+    title: "Anti-von Willebrand factor nanobody, immunosuppressive, and plasma exchange strategies for acute immune thrombotic thrombocytopenic purpura: a network meta-analysis"
+    review_question: "How do caplacizumab-based, rituximab-based and plasma exchange-based strategies compare for acute iTTP outcomes?"
+    analysis: nma
+    pico:
+      condition: ["thrombotic thrombocytopenic purpura", "iTTP", "aTTP", "immune thrombotic thrombocytopenic purpura",
+                  "acquired thrombotic thrombocytopenic purpura", "immune-mediated thrombotic thrombocytopenic purpura"]
+      population: ["acute immune TTP, adults/adolescents"]
+      intervention: ["caplacizumab", "anti-von Willebrand factor", "anti-vWF", "nanobody", "rituximab", "plasma exchange",
+                     "plasmapheresis", "immunosuppression", "immunosuppressive", "corticosteroids"]
+      comparator: ["placebo", "standard of care", "plasma exchange"]
+      outcomes: ["platelet count normalization", "exacerbation", "relapse", "mortality"]
+      exclude_terms: ["congenital thrombotic thrombocytopenic purpura", "Upshaw-Schulman", "cTTP"]
+    key_trials:
+      - {name: "TITAN", pmid: "26863354", date: "2016-02"}
+      - {name: "HERCULES", pmid: "30625070", date: "2019-01"}
+    assessments: {connected_rct_network: null, transitivity: null, substantive_novelty: true}
+    adjudications:
+      CRD420261389088: {verdict: different, note: "caplacizumab safety only, pairwise"}
+      CRD420251085326: {verdict: different, note: "pairwise caplacizumab vs SOC"}
+      CRD42024612296: {verdict: different, note: "pairwise caplacizumab"}
+      CRD42023454800: {verdict: different, note: "pairwise caplacizumab, completed"}
+      CRD42023449641: {verdict: different, note: "caplacizumab SLR incl. real-world, single agent"}
+      CRD42023389236: {verdict: different, note: "caplacizumab bleeding only"}
+      CRD42021274276: {verdict: different, note: "pairwise caplacizumab + SOC vs SOC"}
+      CRD42021258182: {verdict: different, note: "pairwise caplacizumab, trials"}
+      INPLASY202250149: {verdict: different, note: "pairwise caplacizumab RCTs"}
+      "PMID:41478741": {verdict: different, note: "pairwise caplacizumab SR/MA 2026"}
+      "PMID:38874905": {verdict: different, note: "pairwise caplacizumab SR/MA"}
+      "PMID:38406548": {verdict: different, note: "pairwise caplacizumab SR/MA"}
+      "PMID:39511768": {verdict: different, note: "case report"}
+      "PMID:39644810": {verdict: different, note: "plasma type (cryo-poor vs FFP) only"}

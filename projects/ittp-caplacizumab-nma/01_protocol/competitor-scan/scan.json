@@ -1,0 +1,2260 @@
+{
+  "meta": {
+    "scanned_at": "2026-12-19T08:27:45+00:00",
+    "positive_control": {
+      "ok": true,
+      "accession": "CRD420251083802",
+      "title": "Comparative Efficacy and Safety of Immunotherapeutic Strategies for Cervical Cancer: A Network Meta-Analysis of Randomized Controlled Trials"
+    },
+    "inplasy_control": {
+      "ok": true,
+      "accession": "INPLASY202030017",
+      "error": null
+    },
+    "osf_control": {
+      "ok": true,
+      "accession": "OSF:apwef",
+      "error": null
+    },
+    "registry_since_year": 2024,
+    "review_since": "2023-12-19",
+    "candidates_file": "../../projects/ittp-caplacizumab-nma/01_protocol/competitor-candidates.yaml",
+    "similar": false
+  },
+  "results": [
+    {
+      "id": "ittp-caplacizumab-nma",
+      "title": "Anti-von Willebrand factor nanobody, immunosuppressive, and plasma exchange strategies for acute immune thrombotic thrombocytopenic purpura: a network meta-analysis",
+      "decision": "PENDING_REVIEW",
+      "reasons": [
+        "manual gates not yet assessed: connected_rct_network, transitivity"
+      ],
+      "checks": {
+        "prospero": [
+          {
+            "label": "condition AND intervention, all years",
+            "query": "(\"thrombotic thrombocytopenic purpura\" OR iTTP OR aTTP OR \"immune thrombotic thrombocytopenic purpura\" OR \"acquired thrombotic thrombocytopenic purpura\" OR \"immune-mediated thrombotic thrombocytopenic purpura\") AND (caplacizumab OR \"anti-von Willebrand factor\" OR \"anti-vWF\" OR nanobody OR rituximab OR \"plasma exchange\" OR plasmapheresis OR immunosuppression OR immunosuppressive OR corticosteroids)",
+            "filters": [],
+            "ok": true,
+            "total_hits": 50,
+            "retrieved": 50,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "query": "(\"thrombotic thrombocytopenic purpura\" OR iTTP OR aTTP OR \"immune thrombotic thrombocytopenic purpura\" OR \"acquired thrombotic thrombocytopenic purpura\" OR \"immune-mediated thrombotic thrombocytopenic purpura\")",
+            "filters": [
+              {
+                "name": "yearfirstpublished",
+                "value": [
+                  "2024",
+                  "2025",
+                  "2026"
+                ]
+              }
+            ],
+            "ok": true,
+            "total_hits": 54,
+            "retrieved": 54,
+            "truncated": false
+          }
+        ],
+        "inplasy": [
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "thrombotic thrombocytopenic purpura",
+              "caplacizumab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 1,
+            "retrieved": 1,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "thrombotic thrombocytopenic purpura",
+              "anti-von Willebrand factor"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "thrombotic thrombocytopenic purpura",
+              "anti-vWF"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "thrombotic thrombocytopenic purpura",
+              "nanobody"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "thrombotic thrombocytopenic purpura",
+              "rituximab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "thrombotic thrombocytopenic purpura",
+              "plasma exchange"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "thrombotic thrombocytopenic purpura",
+              "plasmapheresis"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "thrombotic thrombocytopenic purpura",
+              "immunosuppression"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "thrombotic thrombocytopenic purpura",
+              "immunosuppressive"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "thrombotic thrombocytopenic purpura",
+              "corticosteroids"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "iTTP",
+              "caplacizumab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "iTTP",
+              "anti-von Willebrand factor"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "iTTP",
+              "anti-vWF"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "iTTP",
+              "nanobody"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "iTTP",
+              "rituximab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "iTTP",
+              "plasma exchange"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "iTTP",
+              "plasmapheresis"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "iTTP",
+              "immunosuppression"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "iTTP",
+              "immunosuppressive"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "iTTP",
+              "corticosteroids"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "aTTP",
+              "caplacizumab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "aTTP",
+              "anti-von Willebrand factor"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "aTTP",
+              "anti-vWF"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "aTTP",
+              "nanobody"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "aTTP",
+              "rituximab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "aTTP",
+              "plasma exchange"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "aTTP",
+              "plasmapheresis"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "aTTP",
+              "immunosuppression"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "aTTP",
+              "immunosuppressive"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "aTTP",
+              "corticosteroids"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune thrombotic thrombocytopenic purpura",
+              "caplacizumab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune thrombotic thrombocytopenic purpura",
+              "anti-von Willebrand factor"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune thrombotic thrombocytopenic purpura",
+              "anti-vWF"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune thrombotic thrombocytopenic purpura",
+              "nanobody"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune thrombotic thrombocytopenic purpura",
+              "rituximab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune thrombotic thrombocytopenic purpura",
+              "plasma exchange"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune thrombotic thrombocytopenic purpura",
+              "plasmapheresis"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune thrombotic thrombocytopenic purpura",
+              "immunosuppression"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune thrombotic thrombocytopenic purpura",
+              "immunosuppressive"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune thrombotic thrombocytopenic purpura",
+              "corticosteroids"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "acquired thrombotic thrombocytopenic purpura",
+              "caplacizumab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "acquired thrombotic thrombocytopenic purpura",
+              "anti-von Willebrand factor"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "acquired thrombotic thrombocytopenic purpura",
+              "anti-vWF"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "acquired thrombotic thrombocytopenic purpura",
+              "nanobody"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "acquired thrombotic thrombocytopenic purpura",
+              "rituximab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "acquired thrombotic thrombocytopenic purpura",
+              "plasma exchange"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "acquired thrombotic thrombocytopenic purpura",
+              "plasmapheresis"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "acquired thrombotic thrombocytopenic purpura",
+              "immunosuppression"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "acquired thrombotic thrombocytopenic purpura",
+              "immunosuppressive"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "acquired thrombotic thrombocytopenic purpura",
+              "corticosteroids"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune-mediated thrombotic thrombocytopenic purpura",
+              "caplacizumab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune-mediated thrombotic thrombocytopenic purpura",
+              "anti-von Willebrand factor"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune-mediated thrombotic thrombocytopenic purpura",
+              "anti-vWF"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune-mediated thrombotic thrombocytopenic purpura",
+              "nanobody"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune-mediated thrombotic thrombocytopenic purpura",
+              "rituximab"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune-mediated thrombotic thrombocytopenic purpura",
+              "plasma exchange"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune-mediated thrombotic thrombocytopenic purpura",
+              "plasmapheresis"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune-mediated thrombotic thrombocytopenic purpura",
+              "immunosuppression"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune-mediated thrombotic thrombocytopenic purpura",
+              "immunosuppressive"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "immune-mediated thrombotic thrombocytopenic purpura",
+              "corticosteroids"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "thrombotic thrombocytopenic purpura"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "iTTP"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "aTTP"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "immune thrombotic thrombocytopenic purpura"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "acquired thrombotic thrombocytopenic purpura"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "immune-mediated thrombotic thrombocytopenic purpura"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          }
+        ],
+        "osf": [
+          {
+            "title": "thrombotic thrombocytopenic purpura",
+            "since": "2024-01-01",
+            "total_hits": 2,
+            "retrieved": 2,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "iTTP",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "aTTP",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "immune thrombotic thrombocytopenic purpura",
+            "since": "2024-01-01",
+            "total_hits": 1,
+            "retrieved": 1,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "acquired thrombotic thrombocytopenic purpura",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "immune-mediated thrombotic thrombocytopenic purpura",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          }
+        ],
+        "duplicate_groups": 0,
+        "pubmed": {
+          "query": "(\"thrombotic thrombocytopenic purpura\"[tiab] OR \"iTTP\"[tiab] OR \"aTTP\"[tiab] OR \"immune thrombotic thrombocytopenic purpura\"[tiab] OR \"acquired thrombotic thrombocytopenic purpura\"[tiab] OR \"immune-mediated thrombotic thrombocytopenic purpura\"[tiab]) AND (\"caplacizumab\"[tiab] OR \"anti-von Willebrand factor\"[tiab] OR \"anti-vWF\"[tiab] OR \"nanobody\"[tiab] OR \"rituximab\"[tiab] OR \"plasma exchange\"[tiab] OR \"plasmapheresis\"[tiab] OR \"immunosuppression\"[tiab] OR \"immunosuppressive\"[tiab] OR \"corticosteroids\"[tiab]) AND (\"network meta-analysis\"[tiab] OR \"meta-analysis\"[tiab] OR \"systematic review\"[tiab] OR meta-analysis[pt] OR systematic review[pt])",
+          "since": "2023-12-19",
+          "ok": true,
+          "total_hits": 15,
+          "retrieved": 15,
+          "truncated": false
+        },
+        "manual_gates": {
+          "connected_rct_network": null,
+          "transitivity": null,
+          "substantive_novelty": true
+        }
+      },
+      "prospero_hits": [
+        {
+          "accession_number": "CRD420261389088",
+          "title": "Safety of caplacizumab in patients with thrombotic thrombocytopenic purpura (TTP): A systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1389088",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261389088",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "adjudication": "different",
+          "group": "CRD420261389088",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251085326",
+          "title": "Caplacizumab in Managing Immune Thrombotic Thrombocytopenic Purpura: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1085326",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251085326",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "adjudication": "different",
+          "group": "CRD420251085326",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024612296",
+          "title": "Efficacy and safety of Caplacizumab for treatment of Thrombotic Thrombocytopenic Purpura- a systematic Review and in depth Meta-analysis.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "612296",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024612296",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "adjudication": "different",
+          "group": "CRD42024612296",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42023454800",
+          "title": "Results of Caplacizumab in Thrombotic Thrombocytopenic Purpura: a Systematic Review and Meta-Analysis",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "454800",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023454800",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "adjudication": "different",
+          "group": "CRD42023454800",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42023449641",
+          "title": "A systematic literature review (SLR) of caplacizumab for immune thrombotic thrombocytopenic purpura: clinical and real-world evidence",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "449641",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023449641",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "adjudication": "different",
+          "group": "CRD42023449641",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42023389236",
+          "title": "Hemorrhagic complication of caplacizumab in patients with thrombotic thrombocytopenic purpura: A systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "389236",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023389236",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "adjudication": "different",
+          "group": "CRD42023389236",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42021274276",
+          "title": "Comparative effectiveness of caplacizumab + standard of care vs standard of care alone in adult patients with immune thrombotic thrombocytopenic purpura",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2021,
+          "record_id": "274276",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42021274276",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "adjudication": "different",
+          "group": "CRD42021274276",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42021258182",
+          "title": "Safety and efficacy of Caplacizumab in treatment of acquired thrombotic thrombocytopenic purpura: a systematic review and meta-analysis of clinical trial",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2021,
+          "record_id": "258182",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42021258182",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "acquired thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "adjudication": "different",
+          "group": "CRD42021258182",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261441716",
+          "title": "Treatment of Thrombotic Thrombocytopenic Purpura in Children and Adolescents: A Systematic Review of Clinical Outcomes",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1441716",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261441716",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD420261441716",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261386927",
+          "title": "Thrombotic Thrombocytopenic Purpura Presenting as Transient Ischemic Attack: Illustrative Case and Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1386927",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261386927",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD420261386927",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261364572",
+          "title": "Therapeutic Approaches And Outcomes In Pregnancy-Associated Thrombotic Thrombocytopenic Purpura: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1364572",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261364572",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD420261364572",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261363424",
+          "title": "A Systematic Review of Advances in Thrombotic Thrombocytopenic Purpura: Biomarkers and Diagnostic Breakthroughs",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1363424",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261363424",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD420261363424",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261323545",
+          "title": "Applications of Artificial intelligence in Thrombotic Thrombocytopenic Purpura",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1323545",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261323545",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD420261323545",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251066837",
+          "title": "Approaches to the Management of Immune-Mediated Thrombotic Thrombocytopenic Purpura-Associated Stroke: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1066837",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251066837",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune-mediated thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD420251066837",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251002399",
+          "title": "The Use of rADAMTS13 in Thrombotic Thrombocytopenic Purpura (TTP): A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1002399",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251002399",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD420251002399",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024622198",
+          "title": "Splenectomy for the treatment of thrombotic thrombocytopenic purpura",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "622198",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024622198",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD42024622198",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024612298",
+          "title": "Splenectomy as a treatment for relapsed or refractory thrombotic thrombocytopenic purpura: A systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "612298",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024612298",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD42024612298",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024546185",
+          "title": "Diagnostic accuracy of rapid ADAMTS13 activity assays for thrombotic thrombocytopenic purpura (TTP): A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "546185",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024546185",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD42024546185",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024533062",
+          "title": "The Prodromal Phase of Immune-Mediated Thrombotic Thrombocytopenic Purpura: A Systematic Review of the Literature",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "533062",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024533062",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune-mediated thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD42024533062",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42023468463",
+          "title": "Meta analysis of the risk factors, stroke risk, and management of patients with Thrombotic Thrombocytopenic Purpura and Immune Thrombocytopenic Purpura",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "468463",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023468463",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD42023468463",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42022351196",
+          "title": "Thrombotic Thrombocytopenic Purpura (TTP) followed by invasive procedures: A Systematic Review of The Literature",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "351196",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022351196",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD42022351196",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42022338566",
+          "title": "Treatment Safety and Effectiveness in Immune-Mediated and Congenital Thrombotic Thrombocytopenic Purpura: A Systematic Review & Meta-Analysis",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "338566",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022338566",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "excluded:congenital thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD42022338566",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42021249121",
+          "title": "Drug-induced thrombotic thrombocytopenic purpura: a systematic review of case reports and registry data",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2021,
+          "record_id": "249121",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42021249121",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD42021249121",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42020184824",
+          "title": "Pregnancy associated thrombotic thrombocytopenic purpura: a systematic review.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2020,
+          "record_id": "184824",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42020184824",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD42020184824",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42020171275",
+          "title": "Systematic literature review of clinical manifestation, neuroimaging characteristic and prognosis of thrombotic thrombocytopenic purpura with neurological symptoms.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2020,
+          "record_id": "171275",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42020171275",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD42020171275",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42020172273",
+          "title": "Epidemiology of Immune-Mediated and Congenital Thrombotic Thrombocytopenic Purpura (iTTP/cTTP): A Systematic Review",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2020,
+          "record_id": "172273",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42020172273",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "iTTP",
+            "excluded:congenital thrombotic thrombocytopenic purpura",
+            "excluded:cTTP"
+          ],
+          "adjudication": null,
+          "group": "CRD42020172273",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42017078697",
+          "title": "Systematic literature review of resource use and utilities for acquired Thrombotic Thrombocytopenic Purpura (aTTP)",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2017,
+          "record_id": "78697",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42017078697",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "aTTP",
+            "acquired thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "CRD42017078697",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261579587",
+          "title": "Maintenance immunosuppression, relapse and long-term kidney outcomes in children with anti-factor H antibody associated atypical haemolytic uraemic syndrome: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1579587",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261579587",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261491610",
+          "title": "Evidence Asymmetry Between Platelet Efficacy and Patient-Important Outcomes in Immune Thrombocytopenia: A Systematic Review and Meta-analysis of Randomized Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1491610",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261491610",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261350622",
+          "title": "Therapeutic Plasma Exchange for Hyperinflammatory Conditions in Critically Ill Children: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1350622",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261350622",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261455143",
+          "title": "Efficacy and Safety of Second-Line Therapies for Adult Primary Immune Thrombocytopenia: A Network Meta-Analysis and Certainty-of-Evidence Assessment",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1455143",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261455143",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261437840",
+          "title": "Combination Therapy with Rituximab and Plasmapheresis in Lupus Nephritis: A Systematic Review of Case-Based Evidence",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1437840",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261437840",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261436638",
+          "title": "Clinical characteristics, interventions, and outcomes of snakebite-associated thrombotic microangiopathy: a systematic review and meta-analysis (protocol)",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1436638",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261436638",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261409684",
+          "title": "Clinical characteristics, treatment response, and renal outcomes of systemic lupus erythematosus/lupus nephritis-associated atypical hemolytic uremic syndrome phenotype or complement-mediated thrombotic microangiopathy: a systematic review of case-based evidence",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1409684",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261409684",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261293708",
+          "title": "Clinical Characteristics, Management and Outcomes of Systemic Lupus Erythematosus–Associated Atypical Hemolytic Uremic Syndrome: A Systematic Review and Meta-Analysis.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1293708",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261293708",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261299269",
+          "title": "Effects of complement inhibitor and plasmapheresis on prognosis in patients with atypical hemolytic uremic syndrome:a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1299269",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261299269",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261283304",
+          "title": "Treatments for immune-mediated Thrombotic Thrombocitopenic Purpura: a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1283304",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261283304",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261277298",
+          "title": "TMA in the Era of Targeted and Immunotherapies: A Systematic Review of Oncologic Drug-Related Microangiopathies",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1277298",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261277298",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261553925",
+          "title": "Development and evaluation of a taxonomy of artificial intelligence applications in anterior cruciate ligament care",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1553925",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261553925",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261408628",
+          "title": "Diagnosis and treatment of neurological presentations prior to final diagnosis of neurosyphilis: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1408628",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261408628",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261542772",
+          "title": "Aspartate Aminotransferase-to-Platelet Ratio Index (APRI) and Fibrosis-4 (FIB-4) Index as Predictors of Adverse Maternal and Perinatal Outcomes in Hypertensive Disorders of Pregnancy",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1542772",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261542772",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261440128",
+          "title": "A Systematic Review of Pulmonary Tumor Thrombotic Microangiopathy",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1440128",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261440128",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261459485",
+          "title": "Use of risk scores for predicting new atrial fibrillation after ischemic stroke or transient ischemic attack—A protocol for updating a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1459485",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261459485",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261463765",
+          "title": "Target Trial Emulation in Stroke and Cerebrovascular Disease Research: A Systematic Review of Applications, Methodological Quality, and Clinical Implications",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1463765",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261463765",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261461075",
+          "title": "Diagnostic Meta-analysis of the Value of D-Dimer in the Early Diagnosis of Heat Stroke",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1461075",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261461075",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261442460",
+          "title": "Hanta Virus and Pregnancy: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1442460",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261442460",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261434452",
+          "title": "Romiplostim versus Placebo, Standard Supportive Care, or Alternative Therapies for Chemotherapy-Induced Thrombocytopenia: A GRADE-Assessed Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1434452",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261434452",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261333161",
+          "title": "Hydration and Volume Expansion in Pediatric Hemolytic Uremic Syndrome: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1333161",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261333161",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261325833",
+          "title": "Acute Pancreatitis and Atypical Hemolytic Uremic Syndrome: Disentangling a Chicken-and-Egg Relationship — An Individual Patient-Level Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1325833",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261325833",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261296296",
+          "title": "Neurologic Complications and Long-Term Neurologic Outcomes After Sepsis: Evidence From Systematic Review and Updated Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1296296",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261296296",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251266218",
+          "title": "Real-World Effectiveness and Safety of Difelikefalin for Chronic Kidney Disease-Associated Pruritus: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1266218",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251266218",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261283298",
+          "title": "ADAMTS-13 Deficiency and Its Association with Thrombocytopenia and Clinical Outcomes in Sepsis and Critically Ill Patients: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1283298",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261283298",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251186784",
+          "title": "Multifocal Lymphangioendotheliomatosis With Thrombocytopenia in Children: A Systematic Review and Individual Patient Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1186784",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251186784",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251152792",
+          "title": "Economic Evaluations of Blood Purification Technologies for Immune-Mediated Diseases: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1152792",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251152792",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251035795",
+          "title": "Efficacy of Eculizumab in Atypical Hemolytic Uremic Syndrome: A Systematic Review and Meta-Analysis of Single-arm Studies",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1035795",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251035795",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42025649286",
+          "title": "Treatment and outcomes of systemic lupus erythematosis-associated thrombotic microangiopathy: a systematic review and metaanalysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "649286",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42025649286",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42025629879",
+          "title": "Efficacy and Safety of Novel Complement Inhibitors in Atypical Hemolytic Uremic Syndrome: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "629879",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42025629879",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251241182",
+          "title": "Diagnostic accuracy and predictive value of complement biomarkers in thrombotic microangiopathy: A systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1241182",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251241182",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420250378717",
+          "title": "Early and delayed initiation of renal replacement therapy with severe acute kidney injury: A systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "378717",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420250378717",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024601124",
+          "title": "Safety and efficacy of regional citrate anticoagulation in therapeutic plasma exchange: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "601124",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024601124",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024579732",
+          "title": "Thrombotic Microangiopathy of Pregnancy: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "579732",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024579732",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024461175",
+          "title": "Outcomes and prognostic factors of patients with systemic lupus erythematosus-associated thrombotic microangiopathy: a systematic review and meta analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "461175",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024461175",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024568800",
+          "title": "Ocular Manifestations of Primary Thrombotic Microangiopathies : A Descriptive Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "568800",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024568800",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024556228",
+          "title": "Antiviral agents for preventing recurrent herpes simplex keratitis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "556228",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024556228",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024552791",
+          "title": "Effectiveness of cross-matched platelet transfusions in patients with immune platelet refractoriness: a systematic review",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "552791",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024552791",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024533380",
+          "title": "Hematologic disorders associated SARS-CoV-2 infection. A Systematic Review.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "533380",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024533380",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024510823",
+          "title": "Neurological and cognitive signs of TTP at presentation and during follow-up: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "510823",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024510823",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42023440665",
+          "title": "Cryoprecipitate poor plasma instead of fresh frozen plasma as replacement therapy in thrombotic microangiopathies: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "440665",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023440665",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42022362370",
+          "title": "Efficacy of capcilizumab combined with plasma placement in the treatment of acquired thrombocytopenic purpura",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "362370",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022362370",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42022353004",
+          "title": "Gestational and puerperal bleeding and acquired hemophilia A (Project NEBULA): a systematic review of treatments and outcomes of acquired hemophilia A among women in the gestational and puerperal periods",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "353004",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022353004",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42022325170",
+          "title": "Outcomes of thrombotic microangiopathy associated with triggers, following treatment with plasma exchange or plasma infusion: a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "325170",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022325170",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42021271388",
+          "title": "Thrombotic Microangiopathy Following Post Partum Hemorrhage: Case Series and Literature Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2021,
+          "record_id": "271388",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42021271388",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42017078635",
+          "title": "Systematic literature review of the clinical effects, safety and cost-effectiveness of caplacizumab",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2017,
+          "record_id": "78635",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42017078635",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        }
+      ],
+      "inplasy_hits": [
+        {
+          "accession_number": "INPLASY202250149",
+          "title": "Efficacy and safety of caplacizumab in the treatment of thrombotic thrombocytopenic purpura: a meta-analysis of systematic reviews based on high-quality randomized controlled trials",
+          "review_status": "Ongoing",
+          "year_first_published": 2022,
+          "date": "2022-05-27",
+          "url": "https://inplasy.com/inplasy-2022-5-0149/",
+          "registry": "INPLASY",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "adjudication": "different",
+          "group": "INPLASY202250149",
+          "also_registered_as": []
+        }
+      ],
+      "osf_hits": [
+        {
+          "accession_number": "OSF:8ebs6",
+          "title": "Thrombotic Thrombocytopenic Purpura in Pregnancy and the Postpartum Period: A Scoping Review Protocol",
+          "review_status": "registered",
+          "year_first_published": 2026,
+          "date": "2026-11-07",
+          "template": "Generalized Systematic Review Registration",
+          "is_review": true,
+          "url": "https://osf.io/8ebs6/",
+          "registry": "OSF",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "OSF:8ebs6",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "OSF:me6jf",
+          "title": "Cardiac troponin at presentation and mortality in immune thrombotic thrombocytopenic purpura: a systematic review and meta-analysis",
+          "review_status": "registered",
+          "year_first_published": 2026,
+          "date": "2026-11-27",
+          "template": "Generalized Systematic Review Registration",
+          "is_review": true,
+          "url": "https://osf.io/me6jf/",
+          "registry": "OSF",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune thrombotic thrombocytopenic purpura"
+          ],
+          "adjudication": null,
+          "group": "OSF:me6jf",
+          "also_registered_as": []
+        }
+      ],
+      "pubmed_hits": [
+        {
+          "pmid": "38406548",
+          "title": "Does Caplacizumab for the management of thrombotic thrombocytopenic purpura increase the risk of relapse, exacerbation, and bleeding? An updated systematic review and meta-analysis based on revised criteria by the International Working Group for thrombotic thrombocytopenic purpura.",
+          "journal": "EJHaem",
+          "pubdate": "2023/12/18 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38406548/",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "38874905",
+          "title": "Efficacy and relative safety of caplacizumab in immune-mediated thrombotic thrombocytopenic purpura: a systematic review and meta-analysis.",
+          "journal": "Blood Coagul Fibrinolysis",
+          "pubdate": "2024/07/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38874905/",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune-mediated thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "39511768",
+          "title": "Therapeutic Plasma Exchange Management for a Pediatric Patient Presenting With Immune Thrombotic Thrombocytopenic Purpura in a Setting of Common Variable Immunodeficiency.",
+          "journal": "J Clin Apher",
+          "pubdate": "2024/12/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39511768/",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune thrombotic thrombocytopenic purpura",
+            "plasma exchange"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "41478741",
+          "title": "An updated systematic review and meta-analysis of Caplacizumab for immune thrombotic thrombocytopenic purpura: Insights into efficacy and safety.",
+          "journal": "Blood Rev",
+          "pubdate": "2026/04/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41478741/",
+          "overlap": "high",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune thrombotic thrombocytopenic purpura",
+            "caplacizumab"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "37571963",
+          "title": "Bortezomib in relapsed/refractory immune thrombotic thrombocytopenic purpura: A single-centre retrospective cohort and systematic literature review.",
+          "journal": "Br J Haematol",
+          "pubdate": "2024/02/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37571963/",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune thrombotic thrombocytopenic purpura"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "39644810",
+          "title": "Comparing cryoprecipitate-poor plasma to fresh frozen plasma as replacement therapy in thrombotic thrombocytopenic purpura: An updated meta-analysis.",
+          "journal": "Transfus Apher Sci",
+          "pubdate": "2025/02/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39644810/",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "40258188",
+          "title": "Rapid ADAMTS13 activity assays for thrombotic thrombocytopenic purpura: a systematic review and meta-analysis.",
+          "journal": "Blood",
+          "pubdate": "2025/07/10 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40258188/",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "40685137",
+          "title": "Splenectomy for immune thrombotic thrombocytopenic purpura: a systematic review and meta-analysis.",
+          "journal": "J Thromb Haemost",
+          "pubdate": "2025/10/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40685137/",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune thrombotic thrombocytopenic purpura"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "41821526",
+          "title": "Systematic Literature Review of the Economic and Quality of Life Burden of Congenital and Immune-Mediated Thrombotic Thrombocytopenic Purpura.",
+          "journal": "J Blood Med",
+          "pubdate": "2026/03/06 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41821526/",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura",
+            "immune-mediated thrombotic thrombocytopenic purpura"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "41977015",
+          "title": "N-Acetylcysteine Therapy in Thrombotic Thrombocytopenic Purpura: A Systematic Review and Critical Appraisal.",
+          "journal": "J Clin Med",
+          "pubdate": "2026/04/03 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41977015/",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "42338865",
+          "title": "N-acetylcysteine in Thrombotic Thrombocytopenic Purpura: A Systematic Review.",
+          "journal": "Cureus",
+          "pubdate": "2026/05/23 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42338865/",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "42350211",
+          "title": "Artificial intelligence applications in thrombotic thrombocytopenic Purpura: A systematic review of diagnostic, risk stratification, and prognostic models.",
+          "journal": "Blood Rev",
+          "pubdate": "2026/07/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42350211/",
+          "overlap": "partial",
+          "matched_terms": [
+            "thrombotic thrombocytopenic purpura"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "38586727",
+          "title": "Adult Vitamin B12 Deficiency-Associated Pseudo-Thrombotic Microangiopathy: A Systematic Review of Case Reports.",
+          "journal": "Cureus",
+          "pubdate": "2024/03/08 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38586727/",
+          "overlap": "low",
+          "matched_terms": [],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "39534187",
+          "title": "Systematic Review of Individual Patient Data COVID-19 Infection and Vaccination-Associated Thrombotic Microangiopathy.",
+          "journal": "Kidney Int Rep",
+          "pubdate": "2024/08/08 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39534187/",
+          "overlap": "low",
+          "matched_terms": [],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "39729821",
+          "title": "Outcomes in patients with thrombotic microangiopathy associated with a trigger following plasma exchange: A systematic literature review.",
+          "journal": "Transfus Apher Sci",
+          "pubdate": "2025/02/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39729821/",
+          "overlap": "low",
+          "matched_terms": [],
+          "is_nma": false,
+          "adjudication": null
+        }
+      ],
+      "similar_reviews": [],
+      "active_competitors": [],
+      "equivalent_reviews": [],
+      "needs_adjudication": [],
+      "latest_review": null
+    }
+  ]
+}

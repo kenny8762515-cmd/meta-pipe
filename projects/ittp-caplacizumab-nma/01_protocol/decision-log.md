@@ -1,0 +1,50 @@
+# Decision log — ittp-caplacizumab-nma
+
+## 2026-12-19 — Scope decisions (user)
+- Study designs: RCTs **and** comparative observational studies (RoB 2 + ROBINS-I).
+- Databases: PubMed + Scopus only (Embase, Cochrane CENTRAL not added).
+- Analysis type (preliminary): `nma_candidate`.
+
+## 2026-12-19 — Stage 00 competitor scan
+- Run 1: `UNKNOWN` — INPLASY parse failures for queries `TTP AND {corticosteroids, treatments, therapies, therapy}`
+  and truncation for bare `TTP` (593/4409). Cause: the acronym "TTP" also means time-to-progression etc.
+- Fix: removed bare `TTP` from `pico.condition` and generic intervention words; kept `iTTP`, `aTTP` and full names.
+- Run 2: **`PENDING_REVIEW`** — no failed/truncated search; positive controls OK (PROSPERO CRD420251083802,
+  INPLASY202030017, OSF:apwef). 0 OSF hits. Flagged records (title level only; PROSPERO API returns title + status):
+
+| ID | Status | Title scope | Proposed verdict (awaiting user) |
+|---|---|---|---|
+| CRD420261389088 | Ongoing 2026 | caplacizumab safety, pairwise | different (single agent, safety only) |
+| CRD420251085326 | Ongoing 2025 | caplacizumab in iTTP, SR/MA | different (pairwise caplacizumab vs SOC) |
+| CRD42024612296 | Ongoing 2024 | caplacizumab efficacy/safety | different (pairwise) |
+| CRD42023454800 | Completed 2023 | caplacizumab results | different (pairwise) |
+| CRD42023449641 | Ongoing 2023 | caplacizumab SLR incl. real-world | different (pairwise; industry-style SLR) |
+| CRD42023389236 | Ongoing 2023 | caplacizumab bleeding | different (harm only) |
+| CRD42021274276 | Ongoing 2021 | caplacizumab + SOC vs SOC | different (pairwise) |
+| CRD42021258182 | Ongoing 2021 | caplacizumab, clinical trials | different (pairwise) |
+| INPLASY202250149 | 2022 | caplacizumab, RCT-based | different (pairwise) |
+| PMID 41478741 | 2026 | updated SR/MA caplacizumab | different (pairwise) — but sets the bar for novelty |
+| PMID 38874905, 38406548 | 2024 | caplacizumab SR/MA | different (pairwise) |
+| PMID 39511768 | 2024 | pediatric TPE case | different (case report, mis-tagged) |
+| PMID 39644810 | 2025 | cryo-poor plasma vs FFP MA | different (plasma type only) |
+
+- PubMed (all years): **no published NMA/indirect comparison in TTP** (query `TTP AND network meta OR indirect
+  comparison OR mixed treatment` → 1 irrelevant hit, PMID 15461876).
+
+## 2026-12-19 — Feasibility notes (agent inference, to be verified at screening)
+- RCTs in acute iTTP (PubMed scan): TITAN (PMID 26863353), HERCULES (30625070), TPE vs plasma infusion
+  (Rock 1991, 2062330), high- vs standard-dose methylprednisolone (20033409), antiplatelet agents (9299856),
+  cryosupernatant vs FFP (11309826), magnesium MAGMAT (37867165). Each compares an add-on against a shared
+  TPE-based background, so an RCT-only network is star-shaped/sparse and 1991-2023 transitivity is doubtful.
+- Comparative observational evidence exists for: caplacizumab vs historical SOC (e.g. 33150928, 35930694,
+  40235949), front-line rituximab vs none (30201758, 30235478, 28639502, 21926591), cyclophosphamide vs rituximab
+  (33195351). TPE-free caplacizumab regimens appear mostly as single-arm series (40619233) — likely not a
+  connectable node.
+- Manual gates `connected_rct_network`, `transitivity`, `substantive_novelty`: **not yet assessed (user decision)**.
+
+## 2026-12-19 — User decisions after scan
+- All 14 flagged records adjudicated `different` (recorded in `competitor-candidates.yaml`). Re-run: `PENDING_REVIEW`
+  only because `connected_rct_network` and `transitivity` cannot be assessed before screening.
+- `substantive_novelty: true` — no published or registered NMA of iTTP treatment strategies found.
+- Network scope: **strategy A** — nodes TPE+steroid, +rituximab, +caplacizumab, +caplacizumab+rituximab;
+  studies treating patients from 2005 onward; plasma infusion and TPE-free regimens not nodes.

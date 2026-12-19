@@ -1,0 +1,56 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+
+============================================================
+📊 PROJECT STATUS: ittp-caplacizumab-nma
+============================================================
+
+📁 Location: /home/user/meta-pipe/projects/ittp-caplacizumab-nma
+⏰ Checked: 2026-12-19T08:23:07.745637Z
+✅ Completion: 22%
+🎯 Current Stage: 01_protocol
+➡️  Next Action: Complete 01_protocol (Protocol Development)
+
+────────────────────────────────────────────────────────────
+STAGE PROGRESS:
+────────────────────────────────────────────────────────────
+
+🔄 01_protocol - Protocol Development
+   Files: 5
+   Last Modified: 2026-12-19T08:22:47.078396
+   ✗ Missing: pico.yaml, eligibility.md
+
+🔄 02_search - Literature Search
+   Files: 0
+   ✗ Missing: round-01/dedupe.bib, round-01/queries.txt
+
+🔄 03_screening - Title/Abstract Screening
+   Files: 0
+   ✗ Missing: round-01/decisions.csv, round-01/agreement.md
+
+🔄 04_fulltext - Full-text Retrieval & Screening
+   Files: 0
+   ✗ Missing: manifest.csv, fulltext_decisions.csv, ft_agreement.md
+
+🔄 05_extraction - Data Extraction
+   Files: 0
+   ✗ Missing: round-01/extraction.csv, data-dictionary.md
+
+✅ 06_analysis - Meta-Analysis
+   Files: 0
+   ✓ Present: figures/, tables/
+
+🔄 07_manuscript - Manuscript Assembly
+   Files: 0
+   ✗ Missing: index.qmd, manuscript_outline.md
+
+🔄 08_reviews - GRADE Assessment
+   Files: 0
+   ✗ Missing: grade_summary.csv
+
+✅ 09_qa - Quality Assurance
+   Files: 1
+   Last Modified: 2026-12-19T08:18:07.798866
+   ✓ Present: pipeline-checklist.md
+
+────────────────────────────────────────────────────────────
+

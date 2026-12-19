@@ -1,0 +1,9 @@
+Anti-von Willebrand factor nanobody, immunosuppressive, and plasma exchange strategies for acute immune thrombotic thrombocytopenic purpura: a network meta-analysis
+
+Population: adults (and adolescents) with acute immune-mediated thrombotic thrombocytopenic purpura (iTTP; acquired TTP with severe ADAMTS13 deficiency). Exclude congenital TTP (cTTP).
+Interventions / nodes (strategy A, user decision 2026-12-19): (1) TPE + corticosteroids; (2) TPE + corticosteroids + first-line rituximab; (3) TPE + corticosteroids + caplacizumab; (4) TPE + corticosteroids + rituximab + caplacizumab. Other immunosuppressants (e.g. cyclophosphamide, cyclosporine) only if connected.
+Publication/enrolment window: studies of patients treated from 2005 onward (to limit era-related intransitivity). Plasma infusion and TPE-free regimens excluded as nodes.
+Outcomes: time to platelet count normalization; exacerbation; relapse; composite TTP-related death / recurrence / major thromboembolic event; all-cause mortality; number of TPE sessions; bleeding adverse events.
+Study design: RCTs + observational comparative studies (RoB 2 / ROBINS-I).
+Databases: PubMed + Scopus (Embase and Cochrane CENTRAL not added, by user decision 2026-12-19).
+Analysis type (preliminary): nma_candidate.
