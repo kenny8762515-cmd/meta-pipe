@@ -55,3 +55,12 @@
   node-assignment rule (≥50% front-line rituximab), composite primary outcome, ≥10 patients/arm, no language limit,
   conference abstracts excluded but logged for ROB-MEN.
 - Registration: `pending` — PROSPERO registration recommended before the Stage 02 search.
+
+## 2026-12-19 — Stage 02 search (round-01)
+- PubMed: 1,401 records, complete (esearch_count = retrieved). Contact email sent to NCBI: generic client address.
+- Scopus: API returned 403 AUTHENTICATION_ERROR ("Requestor configuration settings insufficient"), i.e. no
+  institutional entitlement from this host. **User decision: proceed with PubMed only for this exploratory run,
+  knowingly deviating from the pipeline minimum (PubMed + Scopus).** Must be re-run with Scopus (insttoken or
+  manual export) before any submission; to be reported as a limitation otherwise.
+- Dedupe: 1,401 → 1,401 (single source, 0 collisions).
+- Abstract enrichment: 1,308/1,401 (93.4%; PubMed 1,241, OpenAlex 66, CrossRef 1); 93 without abstract kept.

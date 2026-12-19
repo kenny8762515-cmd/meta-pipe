@@ -1,11 +1,11 @@
 # Pipeline progress — ittp-caplacizumab-nma
 
-_Snapshot written by tooling/hooks/pipeline-progress.sh at 2026-12-19T08:31:32Z (session `765b71e3`)._
+_Snapshot written by tooling/hooks/pipeline-progress.sh at 2026-12-19T08:37:19Z (session `765b71e3`)._
 
 | Stage | What it holds | Done | Files |
 |---|---|---|---|
-| 01_protocol | Protocol, PICO, eligibility | ✅ | 10 |
-| 02_search | Database queries, .bib results | ⬜ | 0 |
+| 01_protocol | Protocol, PICO, eligibility | ✅ | 11 |
+| 02_search | Database queries, .bib results | ✅ | 3 |
 | 03_screening | Title/abstract dual review | ⬜ | 0 |
 | 04_fulltext | PDFs, full-text eligibility | ⬜ | 0 |
 | 05_extraction | Extraction database | ⬜ | 0 |
@@ -35,7 +35,7 @@ warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be remo
 ============================================================
 
 📁 Location: /home/user/meta-pipe/projects/ittp-caplacizumab-nma
-⏰ Checked: 2026-12-19T08:31:32.642417Z
+⏰ Checked: 2026-12-19T08:37:19.563287Z
 ✅ Completion: 33%
 🎯 Current Stage: 02_search
 ➡️  Next Action: Complete 02_search (Literature Search)

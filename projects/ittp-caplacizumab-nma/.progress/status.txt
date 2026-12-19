@@ -5,7 +5,7 @@ warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be remo
 ============================================================
 
 📁 Location: /home/user/meta-pipe/projects/ittp-caplacizumab-nma
-⏰ Checked: 2026-12-19T08:31:32.715742Z
+⏰ Checked: 2026-12-19T08:37:19.620303Z
 ✅ Completion: 33%
 🎯 Current Stage: 02_search
 ➡️  Next Action: Complete 02_search (Literature Search)
@@ -15,13 +15,15 @@ STAGE PROGRESS:
 ────────────────────────────────────────────────────────────
 
 ✅ 01_protocol - Protocol Development
-   Files: 10
-   Last Modified: 2026-12-19T08:31:16.684295
+   Files: 11
+   Last Modified: 2026-12-19T08:35:28.966332
    ✓ Present: pico.yaml, eligibility.md
 
 🔄 02_search - Literature Search
-   Files: 0
-   ✗ Missing: round-01/dedupe.bib, round-01/queries.txt
+   Files: 3
+   Last Modified: 2026-12-19T08:36:49.400057
+   ✓ Present: round-01/queries.txt
+   ✗ Missing: round-01/dedupe.bib
 
 🔄 03_screening - Title/Abstract Screening
    Files: 0
