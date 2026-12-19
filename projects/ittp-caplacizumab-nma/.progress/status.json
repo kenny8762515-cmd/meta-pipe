@@ -1,20 +1,20 @@
 {
   "project_name": "ittp-caplacizumab-nma",
   "project_root": "/home/user/meta-pipe/projects/ittp-caplacizumab-nma",
-  "timestamp": "2026-12-19T08:29:17.010229Z",
+  "timestamp": "2026-12-19T08:31:32.790279Z",
   "stages": {
     "01_protocol": {
       "stage": "01_protocol",
       "name": "Protocol Development",
       "exists": true,
-      "validated": false,
-      "key_files_present": [],
-      "key_files_missing": [
+      "validated": true,
+      "key_files_present": [
         "pico.yaml",
         "eligibility.md"
       ],
-      "file_count": 5,
-      "last_modified": "2026-12-19T08:29:00.261813"
+      "key_files_missing": [],
+      "file_count": 10,
+      "last_modified": "2026-12-19T08:31:16.684295"
     },
     "02_search": {
       "stage": "02_search",
@@ -120,7 +120,7 @@
       "last_modified": "2026-12-19T08:18:07.798866"
     }
   },
-  "current_stage": "01_protocol",
-  "completion_percentage": 22,
-  "next_action": "Complete 01_protocol (Protocol Development)"
+  "current_stage": "02_search",
+  "completion_percentage": 33,
+  "next_action": "Complete 02_search (Literature Search)"
 }

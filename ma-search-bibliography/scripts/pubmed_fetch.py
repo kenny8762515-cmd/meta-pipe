@@ -41,7 +41,16 @@ def format_authors(author_list: List[Dict[str, Any]]) -> str:
     if not author_list:
         return ""
     names = []
-    for author in author_list:
+    # Bookshelf records nest author groups (one list per Type, e.g. authors / editors).
+    flat: List[Any] = []
+    for item in author_list:
+        if isinstance(item, list):
+            flat.extend(item)
+        else:
+            flat.append(item)
+    for author in flat:
+        if not hasattr(author, "get"):
+            continue
         last = author.get("LastName")
         initials = author.get("Initials")
         if last and initials:
