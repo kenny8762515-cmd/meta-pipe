@@ -1,7 +1,7 @@
 {
   "project_name": "ittp-caplacizumab-nma",
   "project_root": "/home/user/meta-pipe/projects/ittp-caplacizumab-nma",
-  "timestamp": "2026-12-19T08:37:19.691349Z",
+  "timestamp": "2026-12-20T11:29:57.572546Z",
   "stages": {
     "01_protocol": {
       "stage": "01_protocol",
@@ -14,21 +14,20 @@
       ],
       "key_files_missing": [],
       "file_count": 11,
-      "last_modified": "2026-12-19T08:35:28.966332"
+      "last_modified": "2026-12-19T08:42:51.425270"
     },
     "02_search": {
       "stage": "02_search",
       "name": "Literature Search",
       "exists": true,
-      "validated": false,
+      "validated": true,
       "key_files_present": [
+        "round-01/dedupe.bib",
         "round-01/queries.txt"
       ],
-      "key_files_missing": [
-        "round-01/dedupe.bib"
-      ],
-      "file_count": 3,
-      "last_modified": "2026-12-19T08:36:49.400057"
+      "key_files_missing": [],
+      "file_count": 5,
+      "last_modified": "2026-12-19T08:39:00.997740"
     },
     "03_screening": {
       "stage": "03_screening",
@@ -40,8 +39,8 @@
         "round-01/decisions.csv",
         "round-01/agreement.md"
       ],
-      "file_count": 0,
-      "last_modified": null
+      "file_count": 8,
+      "last_modified": "2026-12-20T11:29:45.784940"
     },
     "04_fulltext": {
       "stage": "04_fulltext",
@@ -121,7 +120,7 @@
       "last_modified": "2026-12-19T08:18:07.798866"
     }
   },
-  "current_stage": "02_search",
-  "completion_percentage": 33,
-  "next_action": "Complete 02_search (Literature Search)"
+  "current_stage": "03_screening",
+  "completion_percentage": 44,
+  "next_action": "Complete 03_screening (Title/Abstract Screening)"
 }

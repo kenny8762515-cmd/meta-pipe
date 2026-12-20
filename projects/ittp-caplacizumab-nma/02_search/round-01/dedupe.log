@@ -1,3 +1,7 @@
-input_records: 1401
+inputs:
+- projects/ittp-caplacizumab-nma/02_search/round-01/results.bib: 1401
+merged_records: 1401
 deduped_records: 1401
 collisions: 0
+title_only_matches: 0
+ai_restricted_records: 0

@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-20T11:30:35.228784Z", "stage": "03_screening", "artifact": "03_screening/round-01/decisions.csv", "generator": "ai", "deviations": ["dual AI reviewers (same model family, claude haiku); conflicts resolved liberally by rule, no human adjudication"], "notes": ""}

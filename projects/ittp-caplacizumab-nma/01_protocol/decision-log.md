@@ -64,3 +64,15 @@
   manual export) before any submission; to be reported as a limitation otherwise.
 - Dedupe: 1,401 → 1,401 (single source, 0 collisions).
 - Abstract enrichment: 1,308/1,401 (93.4%; PubMed 1,241, OpenAlex 66, CrossRef 1); 93 without abstract kept.
+
+## 2026-12-20 — Stage 03 title/abstract screening (round-01)
+- Dual independent AI review with `ai_screen.py` (backend: claude CLI, default model haiku), 4 shards × 2 reviewers,
+  batch 10; criteria = `eligibility.md` v1.0.
+- Reviewer 1: exclude 1,185 / include 18 / maybe 198. Reviewer 2: exclude 1,173 / include 15 / maybe 213.
+- Agreement 94.5%, **Cohen's kappa 0.797** (3-category). Gate ≥0.60 passed.
+- Conflicts (77) resolved by rule, no human adjudication: any include → include; else maybe (advance to full text).
+- Final: exclude 1,145; **advance 256** (include 21, maybe 235).
+- Known-item check: Jestin 2018 (PMID 30201758, pre-emptive rituximab in remission) excluded — consistent with
+  protocol (not front-line). Other known items advanced.
+- Stage assertions: 03 PASS; 02 FAIL only on missing Scopus (user-approved deviation).
+- Deviation stamped: dual AI reviewers of the same model family; human verification of advanced records advised.

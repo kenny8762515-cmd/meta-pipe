@@ -1,0 +1,117 @@
+{
+  "round": "round-01",
+  "selected_sources": [
+    "pubmed"
+  ],
+  "databases": [
+    {
+      "database": "pubmed",
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+      "status": "complete",
+      "issue": "",
+      "query": "(\"Purpura, Thrombotic Thrombocytopenic\"[Mesh] OR \"thrombotic thrombocytopenic purpura\"[tiab] OR \"thrombotic thrombocytopaenic purpura\"[tiab] OR iTTP[tiab] OR aTTP[tiab] OR \"immune TTP\"[tiab] OR \"acquired TTP\"[tiab] OR \"ADAMTS13 deficiency\"[tiab]) AND (caplacizumab[tiab] OR \"ALX-0081\"[tiab] OR \"ALX 0081\"[tiab] OR Cablivi[tiab] OR \"anti-von Willebrand\"[tiab] OR \"anti-VWF\"[tiab] OR nanobod*[tiab] OR \"Single-Domain Antibodies\"[Mesh] OR rituximab[tiab] OR \"Rituximab\"[Mesh] OR \"anti-CD20\"[tiab] OR \"Plasma Exchange\"[Mesh] OR \"plasma exchange\"[tiab] OR plasmapheresis[tiab] OR \"Plasmapheresis\"[Mesh] OR \"Adrenal Cortex Hormones\"[Mesh] OR corticosteroid*[tiab] OR glucocorticoid*[tiab] OR steroid*[tiab] OR methylprednisolone[tiab] OR prednisone[tiab] OR prednisolone[tiab] OR immunosuppress*[tiab] OR \"Immunosuppressive Agents\"[Mesh] OR treatment*[ti] OR therap*[ti] OR management[ti] OR outcome*[ti]) AND (\"2005/01/01\"[dp] : \"3000\"[dp]) NOT (case reports[pt] OR editorial[pt] OR comment[pt]) NOT (animals[mh] NOT humans[mh])",
+      "query_hash": "5f64163a2f12a9801ab08213d6c047b2cd2c961a185659313c9b570e5f6c3b98",
+      "params": {
+        "date": "2026-12-19T08:36:49.399965Z",
+        "query": "(\"Purpura, Thrombotic Thrombocytopenic\"[Mesh] OR \"thrombotic thrombocytopenic purpura\"[tiab] OR \"thrombotic thrombocytopaenic purpura\"[tiab] OR iTTP[tiab] OR aTTP[tiab] OR \"immune TTP\"[tiab] OR \"acquired TTP\"[tiab] OR \"ADAMTS13 deficiency\"[tiab]) AND (caplacizumab[tiab] OR \"ALX-0081\"[tiab] OR \"ALX 0081\"[tiab] OR Cablivi[tiab] OR \"anti-von Willebrand\"[tiab] OR \"anti-VWF\"[tiab] OR nanobod*[tiab] OR \"Single-Domain Antibodies\"[Mesh] OR rituximab[tiab] OR \"Rituximab\"[Mesh] OR \"anti-CD20\"[tiab] OR \"Plasma Exchange\"[Mesh] OR \"plasma exchange\"[tiab] OR plasmapheresis[tiab] OR \"Plasmapheresis\"[Mesh] OR \"Adrenal Cortex Hormones\"[Mesh] OR corticosteroid*[tiab] OR glucocorticoid*[tiab] OR steroid*[tiab] OR methylprednisolone[tiab] OR prednisone[tiab] OR prednisolone[tiab] OR immunosuppress*[tiab] OR \"Immunosuppressive Agents\"[Mesh] OR treatment*[ti] OR therap*[ti] OR management[ti] OR outcome*[ti]) AND (\"2005/01/01\"[dp] : \"3000\"[dp]) NOT (case reports[pt] OR editorial[pt] OR comment[pt]) NOT (animals[mh] NOT humans[mh])",
+        "count": "1401",
+        "retrieved": "1401",
+        "total_available": "1401",
+        "esearch_count": "1401",
+        "unretrievable_ids": "",
+        "complete": "true",
+        "mindate": "",
+        "maxdate": "",
+        "datetype": "pdat",
+        "batch_size": "200"
+      },
+      "log_path": "log.md",
+      "export": "results.bib",
+      "export_sha256": "7e5dbdfb6d307f72f675b2b6850b960aa543f5b686363d587d898488d9a25182"
+    },
+    {
+      "database": "scopus",
+      "endpoint": "https://api.elsevier.com/content/search/scopus",
+      "status": "not_run",
+      "issue": "Source not selected for this round",
+      "query": "TITLE-ABS-KEY ( \"thrombotic thrombocytopenic purpura\" OR \"thrombotic thrombocytopaenic purpura\" OR ittp OR attp OR \"immune TTP\" OR \"acquired TTP\" OR \"ADAMTS13 deficiency\" ) AND TITLE-ABS-KEY ( caplacizumab OR \"ALX-0081\" OR cablivi OR \"anti-von Willebrand\" OR \"anti-VWF\" OR nanobod* OR rituximab OR \"anti-CD20\" OR \"plasma exchange\" OR plasmapheresis OR corticosteroid* OR glucocorticoid* OR steroid* OR methylprednisolone OR prednisone OR prednisolone OR immunosuppress* ) AND PUBYEAR > 2004 AND NOT DOCTYPE ( le OR ed OR no )",
+      "query_hash": "be9083eb885f89bad67c6c9f2a0d88c4aabbd98a1944ef288f98e85ffce8c198",
+      "params": {},
+      "log_path": "scopus.log",
+      "export": "scopus.bib",
+      "export_sha256": null
+    },
+    {
+      "database": "embase",
+      "endpoint": "https://api.elsevier.com/content/embase/article",
+      "status": "not_run",
+      "issue": "Source not selected for this round",
+      "query": "",
+      "query_hash": "1107e6d9e0d67de77afb535282747ff9e6da9104a8c5b85bda99be66102374b0",
+      "params": {},
+      "log_path": "embase.log",
+      "export": "embase.bib",
+      "export_sha256": null
+    },
+    {
+      "database": "cochrane",
+      "endpoint": "https://api.cochrane.org/reviews",
+      "status": "not_run",
+      "issue": "Source not selected for this round",
+      "query": "",
+      "query_hash": "1107e6d9e0d67de77afb535282747ff9e6da9104a8c5b85bda99be66102374b0",
+      "params": {},
+      "log_path": "cochrane.log",
+      "export": "cochrane.bib",
+      "export_sha256": null
+    },
+    {
+      "database": "ctgov",
+      "endpoint": "https://clinicaltrials.gov/api/v2/studies",
+      "status": "not_run",
+      "issue": "Source not selected for this round",
+      "query": "",
+      "query_hash": "1107e6d9e0d67de77afb535282747ff9e6da9104a8c5b85bda99be66102374b0",
+      "params": {},
+      "log_path": "ctgov_log.txt",
+      "export": "ctgov.bib",
+      "export_sha256": null
+    },
+    {
+      "database": "zotero",
+      "endpoint": "https://api.zotero.org",
+      "status": "not_run",
+      "issue": "Source not selected for this round",
+      "query": "",
+      "query_hash": "1107e6d9e0d67de77afb535282747ff9e6da9104a8c5b85bda99be66102374b0",
+      "params": {},
+      "log_path": "zotero.log",
+      "export": "zotero.bib",
+      "export_sha256": null
+    },
+    {
+      "database": "cinahl",
+      "endpoint": "https://research.ebsco.com (manual export)",
+      "status": "not_run",
+      "issue": "Source not selected for this round",
+      "query": "",
+      "query_hash": "1107e6d9e0d67de77afb535282747ff9e6da9104a8c5b85bda99be66102374b0",
+      "params": {},
+      "log_path": "cinahl.log",
+      "export": "cinahl.bib",
+      "export_sha256": null
+    },
+    {
+      "database": "central",
+      "endpoint": "https://www.cochranelibrary.com/central (manual export)",
+      "status": "not_run",
+      "issue": "Source not selected for this round",
+      "query": "",
+      "query_hash": "1107e6d9e0d67de77afb535282747ff9e6da9104a8c5b85bda99be66102374b0",
+      "params": {},
+      "log_path": "central.log",
+      "export": "central.bib",
+      "export_sha256": null
+    }
+  ]
+}
